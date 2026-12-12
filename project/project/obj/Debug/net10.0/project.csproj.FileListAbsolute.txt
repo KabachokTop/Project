@@ -1,0 +1,15 @@
+D:\Rob_material\C#\project\project\bin\Debug\net10.0\project.exe
+D:\Rob_material\C#\project\project\bin\Debug\net10.0\project.deps.json
+D:\Rob_material\C#\project\project\bin\Debug\net10.0\project.runtimeconfig.json
+D:\Rob_material\C#\project\project\bin\Debug\net10.0\project.dll
+D:\Rob_material\C#\project\project\bin\Debug\net10.0\project.pdb
+D:\Rob_material\C#\project\project\obj\Debug\net10.0\project.GeneratedMSBuildEditorConfig.editorconfig
+D:\Rob_material\C#\project\project\obj\Debug\net10.0\project.AssemblyInfoInputs.cache
+D:\Rob_material\C#\project\project\obj\Debug\net10.0\project.AssemblyInfo.cs
+D:\Rob_material\C#\project\project\obj\Debug\net10.0\project.csproj.CoreCompileInputs.cache
+D:\Rob_material\C#\project\project\obj\Debug\net10.0\project.dll
+D:\Rob_material\C#\project\project\obj\Debug\net10.0\refint\project.dll
+D:\Rob_material\C#\project\project\obj\Debug\net10.0\project.pdb
+D:\Rob_material\C#\project\project\obj\Debug\net10.0\project.genruntimeconfig.cache
+D:\Rob_material\C#\project\project\obj\Debug\net10.0\ref\project.dll
+D:\Rob_material\C#\project\project\obj\Debug\net10.0\project.csproj.Up2Date
